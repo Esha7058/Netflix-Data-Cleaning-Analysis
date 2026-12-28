@@ -42,7 +42,17 @@ Prepared a cleaned dataset for further exploratory data analysis and visualizati
 - Microsoft Excel
 - Analytical Thinking
 
+## Dataset Information
+- Dataset: Netflix Movies and TV Shows
+- Source: Kaggle
+- Author: Shivam Bansal
+- Total Records: 5,836
+- Total Columns: 12
+- Dataset Link: https://www.kaggle.com/shivamb/netflix-shows
+  
+
 ## Author
 **Esha Rasam**
 
 B.Sc. Data Science Student | Aspiring Data Analyst
+
